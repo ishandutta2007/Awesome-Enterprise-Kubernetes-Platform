@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Red Hat OpenShift on OCI & Oracle Container Engine (OKE)](https://oracle.com)**  
-
-  Enterprise hybrid cloud Kubernetes offering uniting certified Red Hat OpenShift deployments on Oracle Cloud Infrastructure (OCI) with managed OKE clusters and bare-metal performance.
-
-
-
-- **[Red Hat OpenShift Container Platform](https://redhat.com)**  
-
-  Industry-benchmark enterprise Kubernetes application platform bundling RHEL CoreOS, built-in CI/CD, OperatorHub, OVN-Kubernetes networking, virtualization (OpenShift Virtualization), and Advanced Cluster Management.
-
-
-
-- **[SUSE Rancher Prime](https://suse.com)**  
-
-  Enterprise-supported multi-cluster Kubernetes management platform providing centralized RBAC authentication, fleet GitOps, Longhorn storage, NeuVector security, and lifecycle control across any CNCF distribution.
-
-
-
-- **[VMware Tanzu Platform (Broadcom)](https://vmware.com)**  
-
-  Enterprise Kubernetes and application delivery platform integrating vSphere Kubernetes Service (VKS), Tanzu Mission Control multi-cluster governance, and Spring/Cloud Foundry developer workflows.
-
-
-
-- **[Platform9 Managed Kubernetes (PMK)](https://platform9.com)**  
-
-  SaaS-managed hybrid Kubernetes control plane delivering zero-touch upgrades, 24/7 SLA monitoring, and bare-metal/VM cluster orchestration without requiring self-hosted management infrastructure.
-
-
-
-- **[Spectro Cloud Palette](https://spectrocloud.com)**  
-
-  Full-stack enterprise Kubernetes management platform modeling entire clusters—from OS and K8s to CNI, CSI, and service mesh—as declarative Cluster Profiles across cloud, data center, and edge.
-
-
-
-- **[Mirantis Kubernetes Engine (MKE)](https://mirantis.com)**  
-
-  Enterprise container orchestration platform supporting both Kubernetes and Docker Swarm workloads with FIPS 140-3 validated cryptography, RBAC, and Mirantis Container Runtime.
-
-
-
-- **[Nutanix Kubernetes Platform (formerly D2iQ Kommander)](https://nutanix.com)**  
-
-  Enterprise multi-cluster Kubernetes management suite providing fleet-wide policy governance, centralized observability, cost management, and standardized Cluster API provisioning.
-
-
-
-- **[Amazon EKS & EKS Anywhere](https://amazon.com)**  
-
-  Managed cloud and hybrid Kubernetes platform extending the Amazon EKS distribution onto on-premises VMware vSphere and bare-metal hardware with consistent tooling and AWS console visibility.
-
-
-
-- **[Google Distributed Cloud (formerly Google Anthos)](https://google.com)**  
-
-  Hybrid and multi-cloud Kubernetes platform uniting GKE Enterprise fleet management, Anthos Config Management, Cloud Service Mesh, and on-premises bare-metal/VMware runtimes.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Red Hat OpenShift on OCI & Oracle Container Engine (OKE)](https://oracle.com)** | Enterprise hybrid cloud Kubernetes offering uniting certified Red Hat OpenShift deployments on Oracle Cloud Infrastructure (OCI) with managed OKE clusters and bare-metal performance. | **$0/hr** control plane fee; worker nodes from **~$0.01/OCPU/hr** (Ampere A1) | **Always Free:** $0 control plane, up to **2 ARM OCPUs & 12 GB RAM** (Ampere A1), **2 AMD Micro VMs**, **200 GB** block storage; plus **$300 / 30-day** free trial credit. |
+| **[Red Hat OpenShift Container Platform](https://redhat.com)** | Industry-benchmark enterprise Kubernetes application platform bundling RHEL CoreOS, built-in CI/CD, OperatorHub, OVN-Kubernetes networking, virtualization (OpenShift Virtualization), and Advanced Cluster Management. | **$0.171/hr per 4 vCPUs** (managed ROSA/ARO) or **$0.076/hr per 4 vCPUs** (multi-year reserved) | **60-day free trial** (no-cost software evaluation for self-managed or OpenShift Dedicated; user provides own cloud/bare-metal infrastructure). |
+| **[SUSE Rancher Prime](https://suse.com)** | Enterprise-supported multi-cluster Kubernetes management platform providing centralized RBAC authentication, fleet GitOps, Longhorn storage, NeuVector security, and lifecycle control across any CNCF distribution. | **~$2,000+/yr per 2-core / 4-vCPU block** (Standard support; partner-quoted) | **30-day free trial** (Rancher Developer Access / cloud marketplace); **Always Free** open-source Rancher Community Edition (unlimited clusters, community support only). |
+| **[VMware Tanzu Platform (Broadcom)](https://vmware.com)** | Enterprise Kubernetes and application delivery platform integrating vSphere Kubernetes Service (VKS), Tanzu Mission Control multi-cluster governance, and Spring/Cloud Foundry developer workflows. | **~$180–$260+/core/yr** (bundled in vSphere/VCF Foundation subscriptions) | **7-day free trial** (AWS Marketplace modular editions) or **60-day evaluation license** (via Broadcom/VMware partner portal, scoped to specific core/cluster counts). |
+| **[Platform9 Managed Kubernetes (PMK)](https://platform9.com)** | SaaS-managed hybrid Kubernetes control plane delivering zero-touch upgrades, 24/7 SLA monitoring, and bare-metal/VM cluster orchestration without requiring self-hosted management infrastructure. | **$160/node/mo** (Growth plan, from **<$500/mo** up to 50 nodes / 2,000 vCPUs) | **Always Free (Freedom Plan):** Up to **3 clusters** and **20 nodes** (~800 vCPUs) with SaaS management plane & Slack/community support. |
+| **[Spectro Cloud Palette](https://spectrocloud.com)** | Full-stack enterprise Kubernetes management platform modeling entire clusters—from OS and K8s to CNI, CSI, and service mesh—as declarative Cluster Profiles across cloud, data center, and edge. | **Metered per kCh (kilo-Core-hours)** (annual capacity commitments; lower rate for managed EKS/AKS/GKE vs. IaaS) | **Free Tier SaaS tenant** available upon registration (limited to small sandbox cluster/core capacity; exact cap configured per tenant). |
+| **[Mirantis Kubernetes Engine (MKE)](https://mirantis.com)** | Enterprise container orchestration platform supporting both Kubernetes and Docker Swarm workloads with FIPS 140-3 validated cryptography, RBAC, and Mirantis Container Runtime. | **$500/node/yr** (entry commercial tier for <50 nodes) | **Free evaluation trial** via Mirantis Launchpad supporting **up to 15 nodes** on user-provided VMs or bare metal. |
+| **[Nutanix Kubernetes Platform (formerly D2iQ Kommander)](https://nutanix.com)** | Enterprise multi-cluster Kubernetes management suite providing fleet-wide policy governance, centralized observability, cost management, and standardized Cluster API provisioning. | **~$300+/core/yr** (per worker-node CPU core; Starter/Pro/Ultimate tiers) | **Hosted Browser Test Drive** (instant guided sandbox) or **time-limited PoC evaluation keys** via Nutanix sales for on-prem/hybrid clusters. |
+| **[Amazon EKS & EKS Anywhere](https://amazon.com)** | Managed cloud and hybrid Kubernetes platform extending the Amazon EKS distribution onto on-premises VMware vSphere and bare-metal hardware with consistent tooling and AWS console visibility. | **$0.10/cluster/hr** (~$73/mo control plane; **$0.60/hr** for Extended Support) | **No free tier** for EKS control plane ($0.10/hr applies to all clusters); new AWS accounts get **12-month Free Tier** for underlying EC2 `t2.micro`/`t3.micro` (750 hrs/mo). |
+| **[Google Distributed Cloud (formerly Google Anthos)](https://google.com)** | Hybrid and multi-cloud Kubernetes platform uniting GKE Enterprise fleet management, Anthos Config Management, Cloud Service Mesh, and on-premises bare-metal/VMware runtimes. | **$35/vCPU/mo** (GDC Connected, min 96 vCPUs) or **$0.03288/vCPU-hr** (~$24/vCPU/mo software-only) | **$74.40/mo Always Free GKE credit** (covers 1 Zonal cluster control plane) + **$300 / 90-day** GCP free trial credit (excludes GDC hardware contracts). |
 
 
 
