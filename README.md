@@ -18,7 +18,7 @@
 
 **Last updated: December 2026**
 
-This repository tracks notable **SaaS/commercial enterprise Kubernetes platforms** (with transparent starting prices, free tier limits, and company scale) and **open-source Kubernetes GitHub projects** (sorted by GitHub stars). These platforms, distributions, and cloud-native control planes simplify deploying, upgrading, securing, and governing multi-cluster Kubernetes fleets across on-premises data centers, bare-metal servers, hybrid clouds, and edge environments—uniting centralized RBAC, declarative Cluster API lifecycle management, GitOps delivery, eBPF networking, and virtual clusters.
+This repository tracks notable **SaaS/commercial enterprise Kubernetes platforms** (with transparent starting prices, free tier limits, and company scale) and **open-source Kubernetes GitHub projects** (sorted by GitHub_Stars). These platforms, distributions, and cloud-native control planes simplify deploying, upgrading, securing, and governing multi-cluster Kubernetes fleets across on-premises data centers, bare-metal servers, hybrid clouds, and edge environments—uniting centralized RBAC, declarative Cluster API lifecycle management, GitOps delivery, eBPF networking, and virtual clusters.
 
 Whether you are a **Platform Engineer**, **Kubernetes Administrator**, **SRE**, or **Cloud Architect**, this guide helps you compare enterprise Kubernetes distributions, managed control planes, and open-source CNCF building blocks.
 
@@ -64,84 +64,84 @@ Whether you are a **Platform Engineer**, **Kubernetes Administrator**, **SRE**, 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by **GitHub Stars** in descending order. Click any star badge to view the repository's stargazers.*
+*Sorted by **GitHub_Stars** in descending order. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Kubernetes (`kubernetes/kubernetes`)](https://github.com/kubernetes/kubernetes)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
+- **[Kubernetes (`kubernetes/kubernetes`)](https://github.com/kubernetes/kubernetes)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
   The foundational CNCF graduated open-source container orchestration system automating deployment, scaling, and management of containerized applications across clusters.
 
-- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
+- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub_Stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
   CNCF graduated open-source service mesh providing transparent mTLS encryption, traffic routing, observability, and zero-trust policy enforcement across Kubernetes clusters.
 
-- **[K3s (`k3s-io/k3s`)](https://github.com/k3s-io/k3s)** [![GitHub stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
+- **[K3s (`k3s-io/k3s`)](https://github.com/k3s-io/k3s)** [![GitHub_Stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
   CNCF sandbox lightweight, certified Kubernetes distribution packaged as a single <100MB binary ideal for edge locations, CI/CD, branch offices, and resource-constrained servers.
 
-- **[Rancher (`rancher/rancher`)](https://github.com/rancher/rancher)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
+- **[Rancher (`rancher/rancher`)](https://github.com/rancher/rancher)** [![GitHub_Stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers)  
   Flagship open-source multi-cluster Kubernetes management platform offering an intuitive web UI, centralized SSO/RBAC across clusters, Fleet GitOps, app catalogs, and cluster provisioning.
 
-- **[Cilium (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   CNCF graduated eBPF-based networking, observability, and security CNI replacing `kube-proxy` with high-speed kernel routing, L7 network policies, BGP control plane, and Hubble flow visibility.
 
-- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
   CNCF graduated declarative GitOps continuous delivery engine continuously synchronizing multi-cluster Kubernetes manifests, Helm charts, and Kustomize overlays with Git repositories.
 
-- **[KubeSphere (`kubesphere/kubesphere`)](https://github.com/kubesphere/kubesphere)** [![GitHub stars](https://img.shields.io/github/stars/kubesphere/kubesphere?style=social&color=white)](https://github.com/kubesphere/kubesphere/stargazers)  
+- **[KubeSphere (`kubesphere/kubesphere`)](https://github.com/kubesphere/kubesphere)** [![GitHub_Stars](https://img.shields.io/github/stars/kubesphere/kubesphere?style=social&color=white)](https://github.com/kubesphere/kubesphere/stargazers)  
   Distributed, multi-tenant open-source enterprise Kubernetes container platform featuring a rich web console, built-in DevOps pipelines, observability, app store, and multi-cluster federation.
 
-- **[cert-manager (`cert-manager/cert-manager`)](https://github.com/cert-manager/cert-manager)** [![GitHub stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+- **[cert-manager (`cert-manager/cert-manager`)](https://github.com/cert-manager/cert-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
   CNCF graduated X.509 certificate controller for Kubernetes automating issuance and renewal of TLS certificates from Let's Encrypt, HashiCorp Vault, Venafi, and internal CAs.
 
-- **[Rook (`rook/rook`)](https://github.com/rook/rook)** [![GitHub stars](https://img.shields.io/github/stars/rook/rook?style=social&color=white)](https://github.com/rook/rook/stargazers)  
+- **[Rook (`rook/rook`)](https://github.com/rook/rook)** [![GitHub_Stars](https://img.shields.io/github/stars/rook/rook?style=social&color=white)](https://github.com/rook/rook/stargazers)  
   CNCF graduated cloud-native storage orchestrator turning Ceph distributed block, file, and object storage into self-managing, self-healing Kubernetes services.
 
-- **[Crossplane (`crossplane/crossplane`)](https://github.com/crossplane/crossplane)** [![GitHub stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
+- **[Crossplane (`crossplane/crossplane`)](https://github.com/crossplane/crossplane)** [![GitHub_Stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
   CNCF incubating open-source control plane framework enabling platform teams to compose and provision cloud infrastructure and services using Kubernetes-native APIs.
 
-- **[Talos Linux (`siderolabs/talos`)](https://github.com/siderolabs/talos)** [![GitHub stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
+- **[Talos Linux (`siderolabs/talos`)](https://github.com/siderolabs/talos)** [![GitHub_Stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
   Modern, immutable, minimal open-source Linux operating system engineered exclusively for Kubernetes—eliminating SSH and shells in favor of a declarative, mTLS-secured gRPC API.
 
-- **[vCluster (`loft-sh/vcluster`)](https://github.com/loft-sh/vcluster)** [![GitHub stars](https://img.shields.io/github/stars/loft-sh/vcluster?style=social&color=white)](https://github.com/loft-sh/vcluster/stargazers)  
+- **[vCluster (`loft-sh/vcluster`)](https://github.com/loft-sh/vcluster)** [![GitHub_Stars](https://img.shields.io/github/stars/loft-sh/vcluster?style=social&color=white)](https://github.com/loft-sh/vcluster/stargazers)  
   Popular open-source virtual Kubernetes cluster engine running lightweight, fully isolated certified K8s control planes inside namespaces of a shared host cluster for multi-tenancy and cost reduction.
 
-- **[Prometheus Operator (`prometheus-operator/prometheus-operator`)](https://github.com/prometheus-operator/prometheus-operator)** [![GitHub stars](https://img.shields.io/github/stars/prometheus-operator/prometheus-operator?style=social&color=white)](https://github.com/prometheus-operator/prometheus-operator/stargazers)  
+- **[Prometheus Operator (`prometheus-operator/prometheus-operator`)](https://github.com/prometheus-operator/prometheus-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus-operator/prometheus-operator?style=social&color=white)](https://github.com/prometheus-operator/prometheus-operator/stargazers)  
   Kubernetes-native operator automating deployment, configuration, and lifecycle management of Prometheus monitoring instances, Alertmanager, and Thanos components.
 
-- **[MicroK8s (`canonical/microk8s`)](https://github.com/canonical/microk8s)** [![GitHub stars](https://img.shields.io/github/stars/canonical/microk8s?style=social&color=white)](https://github.com/canonical/microk8s/stargazers)  
+- **[MicroK8s (`canonical/microk8s`)](https://github.com/canonical/microk8s)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/microk8s?style=social&color=white)](https://github.com/canonical/microk8s/stargazers)  
   Zero-ops, snap-packaged open-source upstream Kubernetes distribution from Canonical featuring one-command add-ons for DNS, Istio, Cilium, GPU support, and high-availability clustering.
 
-- **[Flux CD (`fluxcd/flux2`)](https://github.com/fluxcd/flux2)** [![GitHub stars](https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white)](https://github.com/fluxcd/flux2/stargazers)  
+- **[Flux CD (`fluxcd/flux2`)](https://github.com/fluxcd/flux2)** [![GitHub_Stars](https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white)](https://github.com/fluxcd/flux2/stargazers)  
   CNCF graduated open-source GitOps toolkit keeping Kubernetes clusters in sync with Git, OCI registries, and Helm repositories via modular controllers.
 
-- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   CNCF incubating Kubernetes-native policy engine allowing platform teams to validate, mutate, generate, and verify container images and resources using YAML without learning a new language.
 
-- **[Longhorn (`longhorn/longhorn`)](https://github.com/longhorn/longhorn)** [![GitHub stars](https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white)](https://github.com/longhorn/longhorn/stargazers)  
+- **[Longhorn (`longhorn/longhorn`)](https://github.com/longhorn/longhorn)** [![GitHub_Stars](https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white)](https://github.com/longhorn/longhorn/stargazers)  
   CNCF incubating lightweight, reliable distributed block storage system for Kubernetes featuring snapshots, backups, and disaster recovery.
 
-- **[KubeVirt (`kubevirt/kubevirt`)](https://github.com/kubevirt/kubevirt)** [![GitHub stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers)  
+- **[KubeVirt (`kubevirt/kubevirt`)](https://github.com/kubevirt/kubevirt)** [![GitHub_Stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers)  
   CNCF incubating virtualization extension enabling enterprises to run and manage legacy KVM virtual machines side-by-side with containers inside Kubernetes (powering OpenShift Virtualization and Harvester).
 
-- **[Karmada (`karmada-io/karmada`)](https://github.com/karmada-io/karmada)** [![GitHub stars](https://img.shields.io/github/stars/karmada-io/karmada?style=social&color=white)](https://github.com/karmada-io/karmada/stargazers)  
+- **[Karmada (`karmada-io/karmada`)](https://github.com/karmada-io/karmada)** [![GitHub_Stars](https://img.shields.io/github/stars/karmada-io/karmada?style=social&color=white)](https://github.com/karmada-io/karmada/stargazers)  
   CNCF incubating multi-cloud and multi-cluster Kubernetes orchestration system enabling teams to schedule workloads, fail over, and propagate policies across heterogeneous clusters seamlessly.
 
-- **[Harvester (`harvester/harvester`)](https://github.com/harvester/harvester)** [![GitHub stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)  
+- **[Harvester (`harvester/harvester`)](https://github.com/harvester/harvester)** [![GitHub_Stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)  
   Modern open-source Hyperconverged Infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn as an open alternative to VMware vSphere for hosting K8s clusters and VMs.
 
-- **[Cluster API (`kubernetes-sigs/cluster-api`)](https://github.com/kubernetes-sigs/cluster-api)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/cluster-api?style=social&color=white)](https://github.com/kubernetes-sigs/cluster-api/stargazers)  
+- **[Cluster API (`kubernetes-sigs/cluster-api`)](https://github.com/kubernetes-sigs/cluster-api)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes-sigs/cluster-api?style=social&color=white)](https://github.com/kubernetes-sigs/cluster-api/stargazers)  
   Official Kubernetes SIG open-source project bringing declarative, Kubernetes-style APIs to automate cluster creation, configuration, scaling, and zero-downtime upgrades across AWS, Azure, GCP, vSphere, and bare metal.
 
-- **[OPA Gatekeeper (`open-policy-agent/gatekeeper`)](https://github.com/open-policy-agent/gatekeeper)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers)  
+- **[OPA Gatekeeper (`open-policy-agent/gatekeeper`)](https://github.com/open-policy-agent/gatekeeper)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers)  
   CNCF graduated policy controller for Kubernetes enforcing Rego-based admission policies, audit checks, and compliance guardrails across clusters.
 
-- **[RKE2 (`rancher/rke2`)](https://github.com/rancher/rke2)** [![GitHub stars](https://img.shields.io/github/stars/rancher/rke2?style=social&color=white)](https://github.com/rancher/rke2/stargazers)  
+- **[RKE2 (`rancher/rke2`)](https://github.com/rancher/rke2)** [![GitHub_Stars](https://img.shields.io/github/stars/rancher/rke2?style=social&color=white)](https://github.com/rancher/rke2/stargazers)  
   Security-hardened, CNCF-certified open-source Kubernetes distribution focusing on CIS Benchmark compliance, FIPS 140-2/140-3 readiness, and enterprise data center workloads.
 
-- **[OKD (`okd-project/okd`)](https://github.com/okd-project/okd)** [![GitHub stars](https://img.shields.io/github/stars/okd-project/okd?style=social&color=white)](https://github.com/okd-project/okd/stargazers)  
+- **[OKD (`okd-project/okd`)](https://github.com/okd-project/okd)** [![GitHub_Stars](https://img.shields.io/github/stars/okd-project/okd?style=social&color=white)](https://github.com/okd-project/okd/stargazers)  
   The upstream open-source community distribution of Kubernetes that powers Red Hat OpenShift, featuring Fedora CoreOS, integrated web console, Operators, and developer pipelines.
 
-- **[Kamaji (`clastix/kamaji`)](https://github.com/clastix/kamaji)** [![GitHub stars](https://img.shields.io/github/stars/clastix/kamaji?style=social&color=white)](https://github.com/clastix/kamaji/stargazers)  
+- **[Kamaji (`clastix/kamaji`)](https://github.com/clastix/kamaji)** [![GitHub_Stars](https://img.shields.io/github/stars/clastix/kamaji?style=social&color=white)](https://github.com/clastix/kamaji/stargazers)  
   Open-source hosted control-plane manager running dozens of tenant Kubernetes control planes as standard pods inside a single management cluster (open-source EKS/AKS/GKE architecture).
 
-- **[Flatcar Container Linux (`flatcar/Flatcar`)](https://github.com/flatcar/Flatcar)** [![GitHub stars](https://img.shields.io/github/stars/flatcar/Flatcar?style=social&color=white)](https://github.com/flatcar/Flatcar/stargazers)  
+- **[Flatcar Container Linux (`flatcar/Flatcar`)](https://github.com/flatcar/Flatcar)** [![GitHub_Stars](https://img.shields.io/github/stars/flatcar/Flatcar?style=social&color=white)](https://github.com/flatcar/Flatcar/stargazers)  
   CNCF incubating immutable container operating system (continuation of CoreOS Container Linux) featuring atomic A/B OS updates, Ignition declarative provisioning, and minimal attack surface.
 
 ---
